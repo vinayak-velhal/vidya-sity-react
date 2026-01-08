@@ -1,16 +1,56 @@
-# React + Vite
+# 🎓Vidyasity – Educational Website (React.js)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Vidyasity is a modern, fully responsive educational website built using **React.js (Vite)** and **CSS**.  
+The project focuses on clean UI design, responsiveness, and component-based architecture, making it suitable for universities, colleges, or educational platforms.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Preview
+https://vidyasity.vercel.app
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📸 Project Preview
+![Vidyasity Website Screenshot](/public/vidyasity_output.png)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js (Vite)
+- **Styling:** CSS (Custom CSS, Responsive Design)
+- **Build Tool:** Vite
+- **Version Control:** Git & GitHub
+- **Deployment:** Vercel
+
+---
+
+## ✨ Features
+
+- ✅ Fully Responsive Design (Desktop, Tablet & Mobile)
+- ✅ Clean & Reusable React Components
+- ✅ Hero Section with CTA
+- ✅ Programs Section
+- ✅ About University Section
+- ✅ Campus Gallery
+- ✅ Student Testimonials Slider
+- ✅ Contact Form UI
+- ✅ Footer with Policies & Copyright
+
+---
+
+## 📱 Responsive Design
+
+The website is fully responsive and optimized for:
+
+- Desktop
+
+- Tablet
+
+- Mobile Devices
+
+---
+
+## 👨‍💻 Author
+
+Vinayak Velhal
